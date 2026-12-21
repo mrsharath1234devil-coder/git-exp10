@@ -1,5 +1,5 @@
 
-name: Invalid Python CI Pipeline
+name: Python CI Pipeline
 
 on:
   push:
@@ -12,10 +12,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up invalid Python version
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: 'invalid-version'
+          python-version: '3.8'
 
       - name: Install dependencies
         run: |
